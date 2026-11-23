@@ -7,9 +7,9 @@
 
 Pre-offer employer research and company due diligence.
 
-**30 秒核心结论：** 4 态证据分类（已证实/线索/冲突/未知） · 3 类高危预警 · 4 项主体穿透核验 · MIT 开源 0 元 · 更新于 2026-11-21。
+**第一次使用可以这样试**　把招聘页上的公司名称与合同拟签主体列在一起，请工具分别列出能核实的来源、仍缺的材料，以及可以直接问 HR 的问题。
 
-**一键安装 / 收藏：** `npx skills add ouxxyy/ouba-classmate --skill sherlock-company` ｜ `claude plugin marketplace add ouxxyy/ouba-classmate` ｜ `gh api -X PUT /user/starred/ouxxyy/sherlock-company`
+**安装：** `npx skills add ouxxyy/ouba-classmate --skill sherlock-company`
 
 **开始使用：** [安装与公司调查示例](#quick-start) · [查看输入输出](#quick-example)。
 
